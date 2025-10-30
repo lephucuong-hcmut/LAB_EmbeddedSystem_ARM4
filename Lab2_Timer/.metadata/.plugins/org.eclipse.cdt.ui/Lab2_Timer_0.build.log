@@ -1,0 +1,10 @@
+15:53:36 **** Incremental Build of configuration Debug for project Lab2_Timer_0 ****
+make -j8 all 
+arm-none-eabi-size  Lab2_Timer_0.elf 
+   text	   data	    bss	    dec	    hex	filename
+  11716	     28	   1892	  13636	   3544	Lab2_Timer_0.elf
+Finished building: default.size.stdout
+ 
+
+15:53:36 Build Finished. 0 errors, 0 warnings. (took 268ms)
+

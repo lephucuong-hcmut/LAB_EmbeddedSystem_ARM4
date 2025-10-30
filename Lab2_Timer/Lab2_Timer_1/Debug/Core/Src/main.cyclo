@@ -1,0 +1,7 @@
+../Core/Src/main.c:72:5:main	2
+../Core/Src/main.c:139:6:SystemClock_Config	3
+../Core/Src/main.c:179:6:init_system	1
+../Core/Src/main.c:186:6:Led_Debug	2
+../Core/Src/main.c:192:6:Led_Y0	2
+../Core/Src/main.c:200:6:Led_Y1	2
+../Core/Src/main.c:213:6:Error_Handler	1

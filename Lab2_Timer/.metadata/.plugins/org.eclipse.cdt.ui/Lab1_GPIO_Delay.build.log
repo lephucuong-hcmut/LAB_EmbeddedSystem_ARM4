@@ -1,0 +1,10 @@
+16:02:56 **** Incremental Build of configuration Debug for project Lab1_GPIO_Delay ****
+make -j8 all 
+arm-none-eabi-size  Lab1_GPIO_Delay.elf 
+   text	   data	    bss	    dec	    hex	filename
+   6176	     20	   1572	   7768	   1e58	Lab1_GPIO_Delay.elf
+Finished building: default.size.stdout
+ 
+
+16:02:56 Build Finished. 0 errors, 0 warnings. (took 265ms)
+
